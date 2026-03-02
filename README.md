@@ -1,0 +1,1 @@
+# kintore-nikki-privacy
